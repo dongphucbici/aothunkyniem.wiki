@@ -1,0 +1,2 @@
+Mẫu đồng phục áo thun kỷ niệm 15 năm màu hồng dễ thương với phong cách thiết kế đơn giản và chất vải thun cotton 4 chiều mang lại cho người mặc cảm giác thoải mái. 
+https://www.bici.vn/p/ao-dong-phuc-15-nam-mau-hong-de-thuong-1.html
