@@ -1,0 +1,2 @@
+Một mẫu áo thun kỷ niệm màu đen sang tọng cùng với hình in màu trắng nổi bật sẽ là một lựa chọn lý tưởng dành cho bạn trong ngày kỷ niệm 10 năm ra trường: 
+https://www.bici.vn/p/ao-dong-phuc-10-nam-ra-truong-mau-den.html
