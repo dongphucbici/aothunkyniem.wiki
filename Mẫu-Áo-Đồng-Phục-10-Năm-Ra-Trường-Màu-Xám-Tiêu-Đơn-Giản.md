@@ -1,0 +1,2 @@
+Mẫu áo đồng phục 10 năm ra trường màu xám tiêu in logo trước ngực trái và sau lưng áo màu xanh đậm được thiết kế bởi BiCi. Đẹp đơn giản - Ý nghĩa.
+https://www.bici.vn/p/ao-dong-phuc-10-nam-ra-truong-mau-xam.html
