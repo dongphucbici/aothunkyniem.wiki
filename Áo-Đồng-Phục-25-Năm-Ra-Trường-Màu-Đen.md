@@ -1,0 +1,2 @@
+Áo đồng phục 25 năm ra trường màu đen, chiếc áo chứa đầy  kỷ niệm của thời học sinh do khách hàng đặt tại BiCi. Mẫu áo đơn giản nhưng mang phong cách sang trọng, lịch thiệp. Cùng tìm hiểu chi tiết về mẫu áo này tại:
+https://www.bici.vn/p/ao-dong-phuc-25-nam-ra-truong-mau-den.html
