@@ -1,0 +1,1 @@
+Mẫu áo thun đồng phục kỷ niệm 20 năm hội ngộ và tri ấn màu hồng phấn dễ thương và đẹp với hình in ấn tượng, cùng xem thêm mẫu áo này tại: https://www.bici.vn/p/ao-dong-phuc-20-nam-mau-hong-phan.html
