@@ -1,0 +1,2 @@
+Mẫu áo đồng phục 25 năm ngày trở về màu tím Huế là sự kết hợp của tuổi trẻ một thời và của cả những con người trưởng thành sau 25 năm trở về trường.
+https://www.bici.vn/p/ao-dong-phuc-25-nam-ngay-tro-ve-mau-tim.html
