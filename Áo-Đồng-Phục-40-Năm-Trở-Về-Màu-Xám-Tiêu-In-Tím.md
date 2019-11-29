@@ -1,0 +1,1 @@
+Với màu sắc đơn giản áo đồng phục 40 năm trở về màu xám tiêu chú trọng làm nổi bật logo màu tím được in mặt trước và sau chiếc áo. Nếu bạn thích thú thì hãy cùng tìm hiểu về mẫu áo này tại:  https://www.bici.vn/p/ao-dong-phuc-40-nam-tro-ve-mau-xam-tieu-in-tim1.html
