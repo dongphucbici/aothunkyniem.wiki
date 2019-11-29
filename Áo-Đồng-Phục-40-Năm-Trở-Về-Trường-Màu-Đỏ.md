@@ -1,0 +1,1 @@
+Mẫu áo đồng phục 40 năm trở về trường màu đỏ đẹp, màu áo đỏ kết hợp với logo màu trắng đơn giản vừa tạo ra cảm giác mạnh mẽ vừa mang lại cảm giác thanh thoát cho cả chiếc áo. Cùng xem thêm tại: https://www.bici.vn/p/ao-dong-phuc-40-nam-tro-ve-truong-mau-do.html
