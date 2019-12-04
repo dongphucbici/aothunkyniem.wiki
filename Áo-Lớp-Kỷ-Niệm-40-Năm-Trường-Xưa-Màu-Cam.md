@@ -1,0 +1,2 @@
+Mẫu áo lớp kỷ niệm 40 năm trường xưa có màu ấn tượng. Chất vải cotton co dãn 4 chiều là sự lựa chọn tuyệt vời nhất cho tập thể lớp bạn trong ngày hè nắng như đổ lửa.
+Khám phá ngay tại: https://www.bici.vn/p/ao-lop-ky-niem-40-nam-truong-xua-mau-cam-1.html
